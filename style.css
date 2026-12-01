@@ -1,0 +1,416 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: lightgray;
+}
+.nav{
+    height: auto;
+    background-color: navy;
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+}
+.nav ul{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    list-style: none;
+}
+.nav ul a{
+    color: gold;
+    font-weight: bold;
+    text-decoration: none;
+     border: 2px solid black;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 3px 5px 15px rgba(0,0,0,0.4);
+    text-shadow: 3px 5px 7px gold;
+    display: inline-block;
+    transition: 1s;
+}
+.hero img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    cursor: pointer;
+}
+.hero{
+    height: auto;
+    background-color: gray;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+    word-spacing: 3px;
+}
+.hero h1{
+    text-shadow: 3px 5px 5px gold;
+}
+.hero p{
+    text-shadow: 3px 5px 5px gold;
+}
+.hero button{
+    background-color: green;
+    color: white;
+    cursor: pointer;
+    padding: 20px;
+    text-shadow: 5px 3px 5px white;
+    box-shadow: 5px 4px 10px rgba(0,0,0,0.7);
+    transition: 1s;
+}
+.about-us{
+    height: auto;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+    word-spacing: 3px;
+}
+.about-us h2{
+    text-shadow: 4px 5px 10px white;
+}
+.about-us p{
+    text-shadow: 4px 5px 10px white;
+}
+.about-us img{
+    width: 100%;
+    object-fit: cover;
+    cursor: pointer;
+}
+.about-us button{
+    background-color: green;
+    color: white;
+    cursor: pointer;
+    padding: 20px;
+    text-shadow: 5px 3px 5px white;
+    box-shadow: 5px 4px 10px rgba(0,0,0,0.7);
+    transition: 1s;
+}
+.destinations{
+    height: auto;
+    background-color: navy;
+    color: gold;
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+    word-spacing: 3px;
+}
+.destinations h3{
+    text-shadow: 3px 5px 7px white;
+}
+.destinations p{
+    text-shadow: 3px 5px 7px white;
+}
+.destinations-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+.destinations-box{
+    height: auto;
+    background-color: gray;
+    color: gold;
+    text-align: center;
+    font-weight: bold;
+    word-spacing: 3px;
+    padding: 20px;
+    cursor: pointer;
+    text-shadow: 2px 5px 8px gold;
+    box-shadow: 5px 5px 7px rgba(0,0,0,0.7);
+    border-radius: 15px;
+    border: 2px solid black;
+    transition: 1s;
+}
+.destinations-box img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.services{
+    height: auto;
+    background-color: black;
+    color: gold;
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+    word-spacing: 3px;
+}
+.services h4{
+    text-shadow: 2px 4px 7px white;
+}
+.services p{
+    text-shadow: 2px 4px 7px white;
+}
+.services-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+.services-box{
+    height: auto;
+    background-color: gray;
+    color: gold;
+    text-align: center;
+    font-weight: bold;
+    word-spacing: 3px;
+    padding: 20px;
+    cursor: pointer;
+    text-shadow: 2px 5px 8px gold;
+    box-shadow: 5px 5px 7px rgba(0,0,0,0.7);
+    border-radius: 15px;
+    border: 2px solid black;
+    transition: 1s;
+}
+.services-box img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.featured-tours{
+    height: auto;
+    background-color: navy;
+    color: gold;
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+    word-spacing: 3px;
+}
+.featured-tours h5{
+    text-shadow: 3px 5px 6px white;
+}
+.featured-tours p{
+    text-shadow: 3px 5px 6px white;
+}
+.featured-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+.featured-box{
+    height: auto;
+    background-color: gray;
+    color: gold;
+    text-align: center;
+    font-weight: bold;
+    word-spacing: 3px;
+    padding: 20px;
+    cursor: pointer;
+    text-shadow: 2px 5px 8px gold;
+    box-shadow: 5px 5px 7px rgba(0,0,0,0.7);
+    border-radius: 15px;
+    border: 2px solid black;
+    transition: 1s;
+}
+.featured-box img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.featured-box button{
+    background-color: green;
+    color: white;
+    cursor: pointer;
+    padding: 20px;
+    text-shadow: 5px 3px 5px white;
+    box-shadow: 5px 4px 10px rgba(0,0,0,0.7);
+    transition: 1s;
+}
+.choose-us{
+     height: auto;
+    background-color: black;
+    color: gold;
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+    word-spacing: 3px;
+}
+.choose-us h6{
+    text-shadow: 3px 5px 6px white;
+}
+.choose-us p{
+    text-shadow: 3px 5px 6px white;
+}
+.gallery{
+    height: auto;
+    background-color: darkgray;
+    color: gold;
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+    word-spacing: 3px;
+}
+.gallery h2{
+    text-shadow: 5px 5px 7px white;
+}
+.gallery p{
+    text-shadow: 5px 5px 7px white;
+}
+.gallery-container{
+    display: grid;
+    justify-content: space-evenly;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr ;
+     gap: 20px;
+}
+.gallery-box{
+    height: auto;
+    background-color: gray;
+    color: gold;
+    text-align: center;
+    font-weight: bold;
+    word-spacing: 3px;
+    padding: 20px;
+    cursor: pointer;
+    text-shadow: 2px 5px 8px gold;
+    box-shadow: 5px 5px 7px rgba(0,0,0,0.7);
+    border-radius: 15px;
+    border: 2px solid black;
+    transition: 1s;
+}
+.gallery-box img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.contact-us{
+    height: auto;
+    background-color: navy;
+    color: gold;
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+    word-spacing: 3px;
+}
+.contact-us button{
+    background-color: green;
+    color: white;
+    cursor: pointer;
+    padding: 20px;
+    text-shadow: 3px 5px 7px gold;
+    box-shadow: 3px 5px 7px rgba(0,0,0,0.4);
+    transition: 1s;
+}
+.footer{
+    height: auto;
+    background-color: black;
+    color: gold;
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+    word-spacing: 3px;
+}
+.footer h1{
+      text-shadow: 2px 5px 7px white;
+}
+.footer p{
+    text-shadow: 2px 5px 7px white;
+}
+.footer-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    gap: 20px;
+}
+.footer-box {
+    height: auto;
+    background-color: gray;
+    color: gold;
+    text-align: center;
+    font-weight: bold;
+    word-spacing: 3px;
+    padding: 20px;
+    cursor: pointer;
+    text-shadow: 2px 5px 8px gold;
+    box-shadow: 5px 5px 7px rgba(0,0,0,0.7);
+    border-radius: 15px;
+    border: 2px solid black;
+    transition: 1s;
+}
+.footer-box ul{
+    list-style: none;
+}
+.footer-box button{
+    background-color: green;
+    color: white;
+    cursor: pointer;
+    padding: 20px;
+    text-shadow: 3px 5px 7px gold;
+    box-shadow: 3px 5px 7px rgba(0,0,0,0.4);
+    transition: 1s;
+}
+.abc{
+    height: auto;
+    background-color: navy;
+    color: gold;
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+    word-spacing: 3px;
+}
+.abc h2{
+    text-shadow: 2px 5px 7px white;
+}
+.abc p{
+    text-shadow: 2px 5px 7px white;
+}
+.abc button{
+    background-color: green;
+    color: white;
+    padding: 20px;
+    cursor: pointer;
+    transition: 1s;
+}
+
+
+
+.nav ul a:hover{
+    background-color: red;
+    transform: scale(1.05);
+}
+.hero button:hover{
+    background-color: black;
+    transform: scale(1.05);
+}
+.about-us button:hover{
+    background-color: black;
+    transform: scale(1.05);
+}
+.featured-box button:hover{
+    background-color: black;
+    transform: scale(1.05);
+}
+.contact-us button:hover{
+    background-color: black;
+    transform: scale(1.05);
+}
+.footer-box button:hover{
+    background-color: black;
+    transform: scale(1.05);
+}
+.abc button:hover{
+    background-color: black;
+    transform: scale(1.05);
+}
+.destinations-box:hover{
+    background-color: brown;
+    transform: scale(1.05);
+}
+.featured-box:hover{
+    background-color: brown;
+    transform: scale(1.05);
+}
+.gallery-box:hover{
+    background-color: brown;
+    transform: scale(1.05);
+}
+.services-box:hover{
+    background-color: brown;
+    transform: scale(1.05);
+}
+.footer-box:hover{
+     background-color: lightslategray;
+     transform: scale(1.05);
+}
